@@ -131,6 +131,6 @@ make release
 
 
 ```Bash
-sudo pip install texttoknowledgegraph
+pip install texttoknowledgegraph
 ```
 
