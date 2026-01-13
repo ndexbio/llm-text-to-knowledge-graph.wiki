@@ -105,7 +105,8 @@ dist
 First deploy to [pypi test][testpypi] server by running this:
 
 ```Bash
-make testrelease
+twine check dist/*
+twine upload dist/* -r testpypi
 ```
 
 **NOTE:** The above requires one to have accounts on [Test PyPI][testpypi] server. [Click here for more information](Expected-configuration-for-.pypirc-file)
@@ -115,7 +116,7 @@ Once the above is done verify deploy was successful by browsing to https://testp
 Also test the package by installing it locally by running this:
 
 ```Bash
-sudo  pip install -i https://testpypi.python.org/pypi texttoknowledgegraph
+pip install -i https://testpypi.python.org/pypi texttoknowledgegraph
 ```
 
 **NOTE:** If there is a problem a new version will need to be tagged in source tree cause pypi does not allow updating of deployed versions.
@@ -125,7 +126,8 @@ sudo  pip install -i https://testpypi.python.org/pypi texttoknowledgegraph
 If the above works perform the formal release by running:
 
 ```Bash
-make release
+twine check dist/*
+twine upload dist/*
 ```
 **NOTE:** The above requires one to have accounts on [PyPI][pypi] server. [Click here for more information](Expected-configuration-for-.pypirc-file)
 
