@@ -5,7 +5,7 @@
 This page describes creation of a new release for textToKnowledgeGraph
 
 
-### NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS and Releases should be done from **main** branch. 
+### NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS. Releases should be done from **main** branch. 
 
 # Testing
 
