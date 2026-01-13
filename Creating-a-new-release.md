@@ -10,16 +10,10 @@ This page describes creation of a new release for textToKnowledgeGraph
 
 # Testing
 
-Before deploy verify code is working by invoking:
-
-```Bash
-make coverage
-```
-The above command runs the unit tests and calculates code coverage of the unit tests.  
-
 ```Bash
  pytest
 ````
+
 All tests should pass
 
 # Linting
